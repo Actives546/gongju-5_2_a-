@@ -1,0 +1,22 @@
+{
+  "groups": [
+    {
+      "name": "app.knowledge",
+      "type": "com.example.qakb.config.KnowledgeProperties",
+      "sourceType": "com.example.qakb.config.KnowledgeProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "app.knowledge.doc-path",
+      "type": "java.lang.String",
+      "sourceType": "com.example.qakb.config.KnowledgeProperties"
+    },
+    {
+      "name": "app.knowledge.supported-types",
+      "type": "java.util.List<java.lang.String>",
+      "sourceType": "com.example.qakb.config.KnowledgeProperties"
+    }
+  ],
+  "hints": []
+}
