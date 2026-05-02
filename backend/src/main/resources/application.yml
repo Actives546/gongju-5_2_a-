@@ -1,0 +1,43 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: qa-knowledge-base
+
+# Spring AI 配置
+spring:
+  ai:
+    # Ollama 本地AI模型配置
+    ollama:
+      base-url: http://localhost:11434
+      chat:
+        options:
+          model: qwen2.5:7b
+          temperature: 0.7
+      embedding:
+        options:
+          model: nomic-embed-text
+
+# 自定义配置
+app:
+  # 本地MD文档存放目录
+  knowledge:
+    doc-path: ./data/knowledge
+    # 支持的文档格式
+    supported-types:
+      - md
+      - markdown
+      - txt
+
+# 向量数据库 Chroma 配置
+chroma:
+  client:
+    host: localhost
+    port: 8000
+
+# 日志配置
+logging:
+  level:
+    com.example.qakb: DEBUG
+    org.springframework.ai: DEBUG
